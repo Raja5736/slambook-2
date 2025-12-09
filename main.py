@@ -1,0 +1,16 @@
+print("Welcome to the Slam Book!")
+
+name = input("What is your name? ")
+nick = input("What do your friends call you? ")
+color = input("What is your favorite color? ")
+food = input("What is your favorite food? ")
+hobby = input("What do you love to do? ")
+msg = input("Write a sweet message: ")
+
+print("\n--- Your Slam Book Page ---")
+print("Name:", name)
+print("Nickname:", nick)
+print("Favorite Color:", color)
+print("Favorite Food:", food)
+print("Hobby:", hobby)
+print("Message:", msg)
